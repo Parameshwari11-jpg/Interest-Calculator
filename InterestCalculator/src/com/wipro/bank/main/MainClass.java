@@ -4,17 +4,12 @@ import java.util.Scanner;
 public interface MainClass {
     public static void main(String[] args)
     {
-    	Scanner sc=new Scanner(System.in);
-    	System.out.print("Enter Tenure(in years):");
-    	int tenure=sc.nextInt();
-    	System.out.print("Enter Principal:");
-    	float principal=sc.nextFloat();
-    	System.out.print("Enter Age:");
-    	int age=sc.nextInt();
-    	System.out.print("Enter Gender:");
-    	String gender=sc.next();
     	BankService service=new BankService();
-    	service.calculate(principal, tenure, age, gender);
-    	sc.close();
+    	service.calculate(1000, 5, 58,"Male");
+    	service.calculate(10000, 10, 35,"Male");
+    	service.calculate(1000, 5, 48,"female");
+    	service.calculate(5000, 10, 26,"female");
+    	service.calculate(7000, 5, 60,"Male");
+
     }
 }
